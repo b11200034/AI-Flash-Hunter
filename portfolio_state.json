@@ -1,6 +1,15 @@
 {
-    "cash": 9595.263410343052,
-    "total_value": 9595.263410343052,
-    "positions": {},
-    "last_daily_report_date": "2026-11-28"
+    "cash": 8595.263410343052,
+    "total_value": 9613.628115277803,
+    "positions": {
+        "AMD": {
+            "buy_time": "2026-11-30 14:34:00",
+            "buy_price": 425.864990234375,
+            "quantity": 2.3458138680293956,
+            "invested_amount": 1000.0,
+            "bars_held": 0,
+            "entry_candle_time": "2026-11-27 12:55:00-05:00"
+        }
+    },
+    "last_daily_report_date": "2026-11-30"
 }
