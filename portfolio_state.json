@@ -1,14 +1,30 @@
 {
-    "cash": 8595.263410343052,
-    "total_value": 9613.628115277803,
+    "cash": 6596.2289317597115,
+    "total_value": 9574.855156591833,
     "positions": {
-        "AMD": {
-            "buy_time": "2026-11-30 14:34:00",
-            "buy_price": 425.864990234375,
-            "quantity": 2.3458138680293956,
+        "NVDA": {
+            "buy_time": "2026-12-01 05:00:01",
+            "buy_price": 153.2050018310547,
+            "quantity": 6.520674834765757,
             "invested_amount": 1000.0,
             "bars_held": 0,
-            "entry_candle_time": "2026-11-27 12:55:00-05:00"
+            "entry_candle_time": "2026-11-30 15:50:00-05:00"
+        },
+        "META": {
+            "buy_time": "2026-12-01 05:00:03",
+            "buy_price": 636.030029296875,
+            "quantity": 1.5706805559234125,
+            "invested_amount": 1000.0,
+            "bars_held": 0,
+            "entry_candle_time": "2026-11-30 15:50:00-05:00"
+        },
+        "AMZN": {
+            "buy_time": "2026-12-01 05:00:04",
+            "buy_price": 260.239990234375,
+            "quantity": 3.8387643616966387,
+            "invested_amount": 1000.0,
+            "bars_held": 0,
+            "entry_candle_time": "2026-11-30 15:50:00-05:00"
         }
     },
     "last_daily_report_date": "2026-11-30"
