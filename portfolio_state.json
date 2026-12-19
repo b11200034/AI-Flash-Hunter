@@ -1,13 +1,13 @@
 {
     "cash": 7640.214593850833,
-    "total_value": 9640.267972028472,
+    "total_value": 9640.359798667672,
     "positions": {
         "TSLA": {
             "buy_time": "2026-12-18 23:28:07",
             "buy_price": 391.6099853515625,
             "quantity": 2.5510074752132823,
             "invested_amount": 1000.0,
-            "bars_held": 0,
+            "bars_held": 1,
             "entry_candle_time": "2026-12-18 15:50:00-05:00"
         },
         "AMZN": {
@@ -15,7 +15,7 @@
             "buy_price": 265.3299865722656,
             "quantity": 3.7651228679646844,
             "invested_amount": 1000.0,
-            "bars_held": 0,
+            "bars_held": 1,
             "entry_candle_time": "2026-12-18 15:50:00-05:00"
         }
     },
