@@ -1,6 +1,15 @@
 {
-    "cash": 9651.193381365882,
-    "total_value": 9651.193381365882,
-    "positions": {},
+    "cash": 8651.193381365882,
+    "total_value": 9650.095721001608,
+    "positions": {
+        "MSFT": {
+            "buy_time": "2026-12-23 22:16:15",
+            "buy_price": 460.1449890136719,
+            "quantity": 2.171054828047508,
+            "invested_amount": 1000.0,
+            "bars_held": 0,
+            "entry_candle_time": "2026-12-23 15:50:00-05:00"
+        }
+    },
     "last_daily_report_date": "2026-12-23"
 }
