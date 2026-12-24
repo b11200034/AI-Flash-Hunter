@@ -1,23 +1,6 @@
 {
-    "cash": 7651.193381365882,
-    "total_value": 9651.582107077214,
-    "positions": {
-        "MSFT": {
-            "buy_time": "2026-12-23 22:16:15",
-            "buy_price": 460.1449890136719,
-            "quantity": 2.171054828047508,
-            "invested_amount": 1000.0,
-            "bars_held": 1,
-            "entry_candle_time": "2026-12-23 15:50:00-05:00"
-        },
-        "AMD": {
-            "buy_time": "2026-12-24 02:45:01",
-            "buy_price": 486.1600036621094,
-            "quantity": 2.0548790366850587,
-            "invested_amount": 1000.0,
-            "bars_held": 1,
-            "entry_candle_time": "2026-12-23 15:50:00-05:00"
-        }
-    },
+    "cash": 9657.365031608391,
+    "total_value": 9657.365031608391,
+    "positions": {},
     "last_daily_report_date": "2026-12-23"
 }
